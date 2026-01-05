@@ -1,0 +1,1132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    /* background-color: black;
+    color: white; */
+}
+
+.topMainDiv {
+    height: 100vh;
+    width: 100%;
+    /* background-color: black; */
+}
+.navBar {
+    height: 78px;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px -6px rgba(81, 81, 81, 0.492);
+}
+.navBar > .name{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: 900;
+    padding-left: 50px;
+}
+.navBar > .list{
+    width: 60%;
+    height: 100%;
+    /* background-color: green; */
+    display: flex;
+}
+
+.list ul{
+   width: 100%;
+   height: 100%;
+   /* background-color: yellow; */
+   display: flex;
+   align-items: center;
+   justify-content: space-evenly;
+   list-style: none;
+}
+.list ul li a{
+    padding: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+}
+.list ul li a:hover{
+    background-color: rgba(237, 230, 230, 0.281);
+}
+.navBar > .btn{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    /* background-color: white; */
+    justify-content: center;
+}
+.navBar > .btn > a button{
+    padding: 10px 20px;
+    font-weight: 600;
+    border-radius: 8px;
+    background-color: rgba(108, 105, 105, 0.315);
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+.navBar > .btn > a button:hover{
+    background-color: #00C9FF;
+    transition: 1s;
+}
+
+.home {
+    width: 100%;
+    height: 90vh;
+    /* background-color: red; */
+    padding: 10px 150px;
+    display: flex;
+}
+.home > .leftMain {
+    width: 60%;
+    height: 100%;
+    /* background-color: blue; */
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 30px;
+    padding: 20px 20px;
+}
+.home > .rightMain {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: green; */
+}
+.leftMain > .fname{
+    width: 130px;
+    height: 30px;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.leftMain > .fname  p{
+    width: 100%;
+    height: 100%;
+    background-color:#C0A631;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    color: white;
+}
+.role{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.role  div{
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.des > p{
+    color: #1E9FAB;
+    animation: showText 2s ease-in-out infinite;
+}
+
+@keyframes showText {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+.descreption > p{
+    width: 80%;
+    font-size: 18px;
+    line-height: 2;
+}
+.mainButton{
+    gap: 20px;
+    display: flex;
+}
+.mainButton > .btn1{
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background-color: #285BD4;
+    color: white;
+    
+}
+.mainButton > a > .btn2{
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background-color: rgba(108, 105, 105, 0.315);
+}
+
+.mainButton > a > .btn2:hover{
+    background-color: #00C9FF;
+    transition: 1s;
+}
+
+.icons{
+    width: 100%;
+   height: 70px;
+   /* background-color: red; */
+   display: flex;
+   align-items: center;
+   gap: 38px;
+}
+
+.icons > div >a{
+    width: 40px;
+    height: 40px;
+    background-color:rgba(130, 127, 127, 0.081);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    box-shadow: 0px 4px 10px -2px rgba(42, 41, 41, 0.492);
+    text-decoration: none;
+    color: black;
+}
+
+.rightMain > div{
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    /* border: 1px solid black; */
+    /* box-shadow: 3px 3px 3px -3px grey; */
+    background-image: url("../assets/photo.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.about{
+    width: 100%;
+    height: 80vh;
+    /* background-color: blue; */
+    margin-top: 50px;
+}
+.aboutHeading{
+    width: 100%;
+    height: 10%;
+    /* background-color: green; */
+    font-size: 36px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.aboutBody{
+    width: 100%;
+    height: 90%;
+    display: flex;
+    padding: 0px 150px;
+}
+.leftAbout{
+    width: 50%;
+    height: 100%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rightAbout{
+    width: 50%;
+    height: 100%;
+    /* background-color: purple; */
+}
+.introduction{
+    width: 90%;
+    height: 40vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    /* bottom: 100px; */
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0px 4px 10px -2px rgba(42, 41, 41, 0.492);
+}
+.phead{
+    font-size: 24px;
+    font-weight: 700;
+}
+.pdes{
+    color: rgb(59, 58, 58);
+    font-size: 15px;
+}
+.introduction > .aboutBtn > a > button{
+    padding: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background-color: #285BD4;
+    color: white;
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+}
+.skill{
+    width: 100%;
+    height: 100%;
+    /* background-color: yellow; */
+    display: flex;
+    position: relative;
+}
+.frontend{
+    width: 33%;
+    height: 100%;
+    /* background-color: red; */
+    padding-left: 20px;
+    padding-top: 120px;
+}
+.backend{
+    width: 33%;
+    height: 100%;
+    /* background-color: green; */
+    padding-top: 120px;
+    padding-left: 20px;
+}
+.database{
+    width: 33%;
+    height: 100%;
+    /* background-color: blue; */
+    padding-top: 120px;
+    padding-left: 20px;
+}
+.skill1Head{
+    font-size: 20px;
+    font-weight: 700;
+}
+.skill2Head{
+    font-size: 20px;
+    font-weight: 700;
+}
+.skill3Head{
+    font-size: 20px;
+    font-weight: 700;
+}   
+.skill1Body {
+    padding-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.skill1Body > div{
+    width: 100px;
+    height: 30px;
+    background-color: #285BD4;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.skill2Body {
+    padding-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.skill2Body > div{
+    width: 100px;
+    height: 30px;
+     background-color: #285BD4;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.skill3Body {
+    padding-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.skill3Body > div{
+    width: 100px;
+    height: 30px;
+    background-color: #285BD4;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.education{
+    width: 100%;
+    height: 80vh;
+    /* background-color: orange; */
+}
+    .educationHeading{
+        width: 100%;
+        height: 10%;
+        /* background-color: red; */
+        font-size: 36px;
+        font-weight: 700;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .educationBody{
+        width: 100%;
+        height: 90%;
+        /* background-color: yellow; */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 70px;
+       
+    }
+    .educationBody > div{
+        width: 350px;
+        height: 270px;
+        background-color: white;
+        border-radius: 20px;
+        box-shadow: 0px 4px 10px -2px rgba(42, 41, 41, 0.492);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        position: relative;
+        overflow: hidden;
+        transition: 0.5s;
+        z-index: 1;
+    }
+
+    .educationBody > div::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 0%;
+        background: #00C9FF;
+        z-index: -1;
+        transition: height 0.5s ease;
+        border-radius: 20px;
+}
+
+.educationBody > div:hover::before {
+    height: 100%;
+}
+    .educationBody > div:hover{
+        transform: scale(1.05);
+        color: white;
+        transition: 0.5s;
+    }
+    .educationBody > div:hover >.icon{
+        color: white;
+        transition: 0.5s;
+    }
+    .educationBody > div:hover >.educationsubtitle{
+        color: white;
+        transition: 0.5s;
+    }
+    .educationBody > div > .icon{
+        font-size: 50px;
+        color: #74C0FC;
+    }
+    .educationHead{
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: 2px;
+    }
+    .educationsubtitle{
+        font-size: 16px;
+        color: gray;
+    }
+.projects{
+    width: 100%;
+    height: 80vh;
+    /* background-color: orange; */
+}
+    .prijectHeading{
+        width: 100%;
+        height: 10%;
+        /* background-color: red; */
+        font-size: 36px;
+        font-weight: 700;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .projectBody{
+        width: 100%;
+        height: 90%;
+        /* background-color: yellow; */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 70px;
+       
+    }
+    .projectBody > div{
+        width: 500px;
+        height: 270px;
+        background-color: white;
+        border-radius: 20px;
+        box-shadow: 0px 4px 10px -2px rgba(42, 41, 41, 0.492);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        position: relative;
+        transition: 0.5s;
+    }
+
+    .projectBody > div::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 0%;
+        background: #00C9FF;
+        z-index: -1;
+        transition: height 0.5s ease;
+        border-radius: 20px;
+}
+
+.projectBody > div:hover::before {
+    height: 100%;
+}
+    .projectBody > div:hover{
+        transform: scale(1.05);
+        color: white;
+        transition: 0.5s;
+    }
+    .projectBody > div:hover >.icon{
+        color: white;
+        transition: 0.5s;
+    }
+    .projectBody > div:hover >.projectSubtitle{
+        color: white;
+        transition: 0.5s;
+    }
+    .projectBody > div > .icon{
+        font-size: 50px;
+        color: #74C0FC;
+    }
+    .projectHead{
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: 2px;
+    }
+    .projectSubtitle{
+        font-size: 16px;
+        color: gray;
+        text-align: center;
+    }
+    .contact{
+        width: 100%;
+        height: 80vh;
+        /* background-color: pink; */
+        text-align: center;
+    }
+    .contactheading{
+        width: 100%;
+        height: 10%;
+        /* background-color: red; */
+        font-size: 36px;
+        font-weight: 700;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .contactdesc{
+        width: 100%;
+        height: 10%;
+        /* background-color: yellow; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .contactmain{
+        width: 100%;
+        height: 100%;
+        /* background-color: purple; */
+        display: flex;
+         padding: 0px 150px;
+         gap: 50px;
+        
+    }
+    .contactleft{  
+        width: 50%;
+        height: 100%;
+        /* background-color: brown; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .contactleft > div{
+        width: 650px;
+        height: 300px;
+        overflow: hidden;
+        background-color: white;
+        border-radius: 20px;
+        box-shadow: 0px 4px 10px -2px rgba(42, 41, 41, 0.492);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        position: relative;
+        transition: transform 0.4s;
+    }
+    .contactleft > div::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;            /* changed from bottom to TOP */
+        width: 100%;
+        height: 0%;
+        background: #00C9FF;
+        z-index: -1;
+        transition: height 0.5s ease;
+    }
+
+    .contactleft > div:hover::before {
+         height: 100%;
+    }
+
+    .contactleft > div:hover {
+        transform: scale(1.05);
+        color: white;
+    }
+    .contactright{
+        width: 50%;
+        height: 100%;
+        /* background-color: green; */
+        display: flex;
+        align-items: center;
+        position: relative;
+    }
+    .contactright > form > input{
+        width: 200px;
+        height: 50px;
+        border-radius: 10px;
+        border: 2px solid grey;
+        outline: grey;
+        padding-left: 10px;
+        margin-bottom: 10px;
+    }
+    .contactright > form > textarea{
+        border-radius:10px ;
+        border: 2px solid grey;
+        outline: grey;
+        padding: 10px 10px;
+    } 
+    .contactright > .sendbtn{
+        width: 100px;
+        height: 50px;
+        /* background-color: red; */
+        position: absolute;
+        bottom: 80px;
+        left: 60px;
+    }
+    .contactright > .sendbtn > button{
+        width: 80%;
+        height: 100%;
+        border: none;
+        outline: none;
+        border-radius: 10px;
+        background-color: #00C9FF;
+        color: white;
+    }
+    .contactright > .sendbtn > button:hover{
+        background-color: #00B5E7;
+    }
+    .footer{
+        width: 100%;
+        height: 50vh;
+        /* background-color: red; */
+        margin-top: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+    }
+    .footer > .f1 >p{
+        font-size: 25px;
+        font-weight: bolder;
+    }
+    .footer > .f2{
+        width: 500px;
+        /* background-color: blue; */
+        display: flex;
+    }
+    .footer > .f2 >ul{
+        width: 100%;
+        height: 100%;
+        /* background-color: pink; */
+        display: flex;
+        align-items: start;
+        justify-content: space-evenly;
+        list-style: none;
+    }
+    .footer > .f2 >ul >li > a{
+        text-decoration: none;
+        color: black;
+    }
+    .footer > .f3{
+        width: 350px;
+        /* background-color: blue; */
+        display: flex;
+        justify-content: space-evenly;
+    }
+    .footer > .f3 > div{
+        width: 50px;
+        height: 50px;
+        background-color: rgba(177, 174, 174, 0.137);
+        box-shadow: 0 4px 6px -2px rgba(81, 81, 81, 0.492);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 20px;
+    }
+
+
+
+/* ------------------ */
+/* RESPONSIVE DESIGN  */
+/* ------------------ */
+
+@media (max-width: 1024px) {
+    .home {
+        padding: 20px 50px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .aboutBody{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-top: 60px;
+    }
+    .leftAbout{
+        width: 100%;
+    }
+    .contactmain {
+        padding: 0 50px;
+    }
+
+    .skill {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .frontend, .backend, .database {
+        width: 100%;
+        padding: 40px 0;
+    }
+    .projects{
+        margin-top: 150px;
+    }
+    .projectBody{
+        display: flex;
+        flex-direction: column;
+        padding: 0px 30px;
+    }
+    .projectBody>div{
+        width: 100%;
+    }
+    .contact{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+    .contactmain{
+        margin-top: 0px;
+    }
+    .contactright{
+        position: relative;
+    }
+    .sendbtn{
+        position: absolute;
+       top: 600px;
+    }
+
+    .education{
+        /* background-color: red; */
+        margin-top: 130px;
+        padding: 0px 30px;
+        /* padding: 0; */
+    }
+    .educationBody{
+        display: flex;
+        flex-direction: column;
+    }
+    .educationBody > div{
+        width: 100%;
+    }
+}
+
+@media (max-width: 1000px) {
+    /* NAV BAR */
+    .navBar {
+        padding: 0 20px;
+    }
+    .navBar .list ul {
+        gap: 20px;
+    }
+
+    /* HOME SECTION */
+    .home {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 20px;
+    }
+
+    .leftMain {
+        width: 100%;
+        align-items: center;
+    }
+
+    .rightMain {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .rightMain > div {
+        width: 280px;
+        height: 280px;
+    }
+
+    .descreption > p {
+        width: 100%;
+    }
+
+    /* ABOUT SECTION */
+    .about {
+        height: auto;
+    }
+
+    .aboutBody {
+        flex-direction: column;
+        gap: 40px;
+        padding: 20px;
+    }
+
+    .leftAbout, .rightAbout {
+        width: 100%;
+    }
+
+    /* PROJECTS SECTION */
+    .projectBody {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .projectBody > div {
+        width: 90%;
+    }
+
+    /* CONTACT SECTION */
+    .contactmain {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .contactleft,
+    .contactright {
+        width: 100%;
+    }
+
+    .contactleft > div {
+        width: 90%;
+    }
+    .contactright{
+        position: relative;
+    }
+    .sendbtn{
+        position: absolute;
+        top: 320px;
+    }
+    /* FOOTER */
+    .footer {
+        height: auto;
+        padding: 40px 0;
+    }
+}
+
+@media (max-width: 912px) {
+    /* NAV BAR */
+    .navBar {
+        padding: 0 20px;
+    }
+    .navBar .list ul {
+        gap: 20px;
+    }
+
+    /* HOME SECTION */
+    .home {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+        padding: 20px;
+    }
+    .icons{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .leftMain {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* background-color: red; */
+    }
+
+    .rightMain {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .rightMain > div {
+        width: 280px;
+        height: 280px;
+    }
+
+    .descreption > p {
+        width: 100%;
+    }
+
+    /* ABOUT SECTION */
+    .about {
+        height: auto;
+    }
+
+    .aboutBody {
+        flex-direction: column;
+        gap: 40px;
+        padding: 20px;
+    }
+
+    .leftAbout, .rightAbout {
+        width: 100%;
+    }
+
+    /* PROJECTS SECTION */
+    .projectBody {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .projectBody > div {
+        width: 90%;
+    }
+
+    /* CONTACT SECTION */
+    .contactmain {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .contactleft,
+    .contactright {
+        width: 100%;
+    }
+
+
+    .contactleft > div {
+        width: 90%;
+    }
+    .contactright{
+        /* background-color: red; */
+        height: auto;
+        padding: 0px 50px;
+    }
+
+.contactright > form > input{
+    display: flex;
+}
+.contactright > .sendbtn{
+    /* background-color: red; */
+    position: absolute;
+    bottom: -60px;
+    left: 40px;
+}
+.contactright > .sendbtn > button{
+    width: 80%;
+    height: 100%;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background-color: #00C9FF;
+    color: white;
+}
+.contactright > .sendbtn > button:hover{
+    background-color: #00B5E7;
+}
+
+    /* FOOTER */
+    .footer {
+        height: auto;
+        padding: 40px 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    /* NAV BAR stack menu */
+    .navBar {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+        gap: 10px;
+    }
+
+    .navBar .list ul {
+        flex-direction: column;
+        gap: 10px;
+        padding: 0px;
+    }
+
+    .navBar .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* HOME */
+    .role div {
+        font-size: 28px;
+    }
+    .rightMain > div {
+        width: 220px;
+        height: 220px;
+    }
+
+    /* SKILLS TAGS */
+    .skill1Body > div,
+    .skill2Body > div,
+    .skill3Body > div {
+        width: 80px;
+        height: 30px;
+        font-size: 12px;
+    }
+
+    .educationBody{
+        display: flex;
+        flex-direction: column;
+    }
+    .educationBody > div{
+        padding: 30px;
+    }
+    .educationBody >div > .icon{
+        font-size: 30px;
+    }
+
+
+     /* project section */
+    .projects{
+        width: 100%;
+        height: auto;
+        /* background-color: red; */
+        margin-bottom: 15px;
+    }
+     .projectBody{
+        position: relative;
+        /* background-color: red; */
+        width: 100%;
+        height: auto;
+     }
+     .projectBody > div{
+        width: 80%;
+        height: auto;
+        padding: 20px;
+     }
+     .prijectHeading{
+        margin-bottom: 15px;
+     }
+    /* contact */
+
+    .contact{
+        width: 100%;
+        height: auto;
+        /* background-color: green; */
+     }
+     .contactleft > div{
+        width: 80%;
+        height: 200px;
+        
+     }
+     .contactright{
+        position: relative;
+        width: 100%;
+        height: auto;
+        /* background-color: pink; */
+     }
+
+     .contactright > .sendbtn{
+        position: absolute;
+        bottom: -50px;
+        left: 20px;
+     }
+
+    /* FOOTER */
+    .footer .f2 ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .introduction{
+        height: auto;
+    }
+    .aboutBtn{
+       display: none;
+    }
+}
+
+.greenBox {
+    background-color: green;
+    padding: 40px;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+}
