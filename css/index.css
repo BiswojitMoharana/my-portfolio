@@ -7,19 +7,46 @@
     color: white; */
 }
 
+:root{
+    --body-bg-color: #ffffff;
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --nav-color: #f5f5f5;
+    --button-color:rgba(108, 105, 105, 0.315);
+    --icon-bg-color:rgba(130, 127, 127, 0.081);
+    --icon-font-color:black;
+    --card-bg-color:#ffffff;
+}
+.topMainDiv.dark{
+    --body-bg-color:#0f172a;
+    --bg-color:#0f172a;
+    --text-color:#e5e7eb;
+    --nav-color:#020617;
+    --card-color:#111827;
+     --button-color:#e5e7eb;
+      --icon-bg-color:white;
+       --icon-font-color:black;
+       --card-bg-color:#061c5090;
+}
+body{
+    margin: 0;
+    background: var(--body-bg-color);
+}
 .topMainDiv {
     height: 100vh;
     width: 100%;
-    /* background-color: black; */
+     background: var(--bg-color);
+    color: var(--text-color);
+    transition: 0.3s;
 }
 .navBar {
     height: 78px;
     width: 100%;
-    /* background-color: red; */
+   background: var(--nav-color);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    box-shadow: 0 4px 6px -6px rgba(81, 81, 81, 0.492);
+    box-shadow: 0 4px 6px -6px rgba(63, 63, 63, 0.834);
 }
 .navBar > .name{
     width: 20%;
@@ -27,6 +54,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    color:var(--text-color);
     font-size: 30px;
     font-weight: 900;
     padding-left: 50px;
@@ -52,7 +80,7 @@
     cursor: pointer;
     border-radius: 10px;
     text-decoration: none;
-    color: black;
+    color: var(--text-color);
 }
 .list ul li a:hover{
     background-color: rgba(237, 230, 230, 0.281);
@@ -64,12 +92,13 @@
     align-items: center;
     /* background-color: white; */
     justify-content: center;
+    gap: 30px;
 }
 .navBar > .btn > a button{
     padding: 10px 20px;
     font-weight: 600;
     border-radius: 8px;
-    background-color: rgba(108, 105, 105, 0.315);
+    background-color:var(--button-color);
     color: black;
     border: none;
     cursor: pointer;
@@ -79,9 +108,19 @@
     transition: 1s;
 }
 
+.btn > .darkLight{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content:  center;
+    font-size: 30px;
+}
+
 .home {
     width: 100%;
-    height: 90vh;
+    height: 80vh;
     /* background-color: red; */
     padding: 10px 150px;
     display: flex;
@@ -182,7 +221,7 @@
     border-radius: 8px;
     border: none;
     cursor: pointer;
-    background-color: rgba(108, 105, 105, 0.315);
+    background-color:var(--button-color);
 }
 
 .mainButton > a > .btn2:hover{
@@ -199,17 +238,17 @@
    gap: 38px;
 }
 
-.icons > div >a{
+.icons > div >a{  
     width: 40px;
     height: 40px;
-    background-color:rgba(130, 127, 127, 0.081);
+    background-color:var(--icon-bg-color);
     display: flex;
     justify-content: center;
     align-items: center;
     border-radius: 50%;
     box-shadow: 0px 4px 10px -2px rgba(42, 41, 41, 0.492);
     text-decoration: none;
-    color: black;
+    color: var(--icon-font-color);
 }
 
 .rightMain > div{
@@ -228,13 +267,14 @@
 .about{
     width: 100%;
     height: 80vh;
-    /* background-color: blue; */
-    margin-top: 50px;
+    background-color: var(--bg-color);
+    /* margin-top: 50px; */
 }
 .aboutHeading{
     width: 100%;
     height: 10%;
-    /* background-color: green; */
+    background-color: var(--bg-color);
+    color: var(--text-color);
     font-size: 36px;
     font-weight: 700;
     display: flex;
@@ -263,7 +303,7 @@
 .introduction{
     width: 90%;
     height: 40vh;
-    background-color: white;
+    background-color: var(--card-bg-color);
     display: flex;
     flex-direction: column;
     justify-content: space-around;
@@ -278,9 +318,10 @@
 .phead{
     font-size: 24px;
     font-weight: 700;
+    color: var(--text-color);
 }
 .pdes{
-    color: rgb(59, 58, 58);
+    color:var(--text-color);
     font-size: 15px;
 }
 .introduction > .aboutBtn > a > button{
@@ -389,13 +430,13 @@
 .education{
     width: 100%;
     height: 80vh;
-    /* background-color: orange; */
+    background-color:var(--bg-color);
 }
     .educationHeading{
         width: 100%;
         height: 10%;
-        /* background-color: red; */
         font-size: 36px;
+        color: var(--text-color);
         font-weight: 700;
         display: flex;
         justify-content: center;
@@ -404,7 +445,7 @@
     .educationBody{
         width: 100%;
         height: 90%;
-        /* background-color: yellow; */
+        background-color: var(--bg-color);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -414,7 +455,7 @@
     .educationBody > div{
         width: 350px;
         height: 270px;
-        background-color: white;
+        background-color:var(--card-bg-color);
         border-radius: 20px;
         box-shadow: 0px 4px 10px -2px rgba(42, 41, 41, 0.492);
         display: flex;
@@ -473,7 +514,7 @@
 .projects{
     width: 100%;
     height: 80vh;
-    /* background-color: orange; */
+    background-color: var(--bg-color);
 }
     .prijectHeading{
         width: 100%;
@@ -488,7 +529,7 @@
     .projectBody{
         width: 100%;
         height: 90%;
-        /* background-color: yellow; */
+        background-color:var(--bg-color);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -498,7 +539,7 @@
     .projectBody > div{
         width: 500px;
         height: 270px;
-        background-color: white;
+        background-color: var(--card-bg-color);
         border-radius: 20px;
         box-shadow: 0px 4px 10px -2px rgba(42, 41, 41, 0.492);
         display: flex;
@@ -555,8 +596,8 @@
     }
     .contact{
         width: 100%;
-        height: 80vh;
-        /* background-color: pink; */
+        height: 90vh;
+        background-color: var(--bg-color);
         text-align: center;
     }
     .contactheading{
@@ -598,7 +639,7 @@
         width: 650px;
         height: 300px;
         overflow: hidden;
-        background-color: white;
+        background-color: var(--card-bg-color);
         border-radius: 20px;
         box-shadow: 0px 4px 10px -2px rgba(42, 41, 41, 0.492);
         display: flex;
@@ -657,7 +698,7 @@
         height: 50px;
         /* background-color: red; */
         position: absolute;
-        bottom: 80px;
+        bottom: 105px;
         left: 60px;
     }
     .contactright > .sendbtn > button{
@@ -675,8 +716,8 @@
     .footer{
         width: 100%;
         height: 50vh;
-        /* background-color: red; */
-        margin-top: 40px;
+        background-color: var(--bg-color);
+        /* margin-top: 40px; */
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -686,6 +727,7 @@
     .footer > .f1 >p{
         font-size: 25px;
         font-weight: bolder;
+        color: var(--text-color);
     }
     .footer > .f2{
         width: 500px;
@@ -703,7 +745,7 @@
     }
     .footer > .f2 >ul >li > a{
         text-decoration: none;
-        color: black;
+        color:var(--text-color);
     }
     .footer > .f3{
         width: 350px;
@@ -714,7 +756,8 @@
     .footer > .f3 > div{
         width: 50px;
         height: 50px;
-        background-color: rgba(177, 174, 174, 0.137);
+        background-color: var(--icon-bg-color);
+        color: var(--icon-font-color);
         box-shadow: 0 4px 6px -2px rgba(81, 81, 81, 0.492);
         border-radius: 50%;
         display: flex;
